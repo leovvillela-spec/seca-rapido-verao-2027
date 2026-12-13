@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seca Rápido Verão 2027 – Leve 5 E-books pelo Preço de 1 (R$ 27,00)</title>
+  <meta name="description" content="Transforme seu corpo para o Verão 2027 sem dietas malucas. Pague apenas 1 guia por R$ 27,00 e leve 4 e-books completos de bônus (valor de R$ 99,60) totalmente GRÁTIS!" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #090d16;
+      --bg-dark-2: #111827;
+      --bg-card-dark: #161f33;
+      --accent-orange: #ff5500;
+      --accent-amber: #f59e0b;
+      --cta-green: #16a34a;
+      --cta-green-bright: #22c55e;
+      --cta-green-hover: #15803d;
+      --red-alert: #dc2626;
+      --text-dark: #0f172a;
+      --text-muted: #475569;
+      --text-light: #f8fafc;
+      --text-light-muted: #cbd5e1;
+      --border-light: #e2e8f0;
+      --border-dark: rgba(255, 255, 255, 0.1);
+      --white: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text-dark);
+      background-color: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, .font-display {
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1140px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Urgency Bar */
+    .urgency-bar {
+      background: linear-gradient(90deg, #b91c1c 0%, #ea580c 50%, #b91c1c 100%);
+      color: var(--white);
+      text-align: center;
+      padding: 11px 16px;
+      font-size: 0.88rem;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      text-transform: uppercase;
+      position: sticky;
+      top: 0;
+      z-index: 900;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Hero Section - Aggressive & High Contrast */
+    .hero {
+      background: radial-gradient(circle at 80% 20%, rgba(255, 85, 0, 0.22) 0%, transparent 45%),
+                  radial-gradient(circle at 15% 80%, rgba(34, 197, 94, 0.14) 0%, transparent 45%),
+                  linear-gradient(160deg, #070a11 0%, #111827 60%, #090d16 100%);
+      color: var(--white);
+      padding: 58px 0 76px;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.18fr 0.82fr;
+      gap: 44px;
+      align-items: center;
+    }
+
+    .pill-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255, 85, 0, 0.18);
+      border: 1px solid rgba(255, 85, 0, 0.55);
+      color: #fdba74;
+      padding: 7px 16px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: 2.7rem;
+      font-weight: 900;
+      line-height: 1.13;
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero h1 .highlight-orange {
+      color: #ff6b1a;
+    }
+
+    .hero h1 .highlight-green {
+      color: #4ade80;
+      text-decoration: underline;
+      text-decoration-color: rgba(74, 222, 128, 0.45);
+      text-underline-offset: 6px;
+    }
+
+    .hero-sub {
+      font-size: 1.12rem;
+      color: var(--text-light-muted);
+      margin-bottom: 26px;
+      line-height: 1.65;
+    }
+
+    .hero-sub strong {
+      color: var(--white);
+    }
+
+    .combo-alert {
+      background: rgba(34, 197, 94, 0.12);
+      border-left: 4px solid #22c55e;
+      padding: 14px 18px;
+      border-radius: 0 12px 12px 0;
+      margin-bottom: 28px;
+      font-size: 0.98rem;
+      color: #ecfdf5;
+    }
+
+    .combo-alert strong {
+      color: #4ade80;
+    }
+
+    .btn-cta {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(180deg, #22c55e 0%, #16a34a 100%);
+      color: var(--white);
+      text-decoration: none;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 1.15rem;
+      padding: 18px 32px;
+      border-radius: 14px;
+      box-shadow: 0 14px 32px rgba(34, 197, 94, 0.4);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      text-align: center;
+      width: 100%;
+      max-width: 470px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+    }
+
+    .btn-cta:hover {
+      transform: translateY(-3px);
+      background: linear-gradient(180deg, #16a34a 0%, #15803d 100%);
+      box-shadow: 0 18px 40px rgba(34, 197, 94, 0.55);
+    }
+
+    .btn-cta span.btn-sub {
+      font-family: 'Inter', sans-serif;
+      font-size: 0.78rem;
+      font-weight: 600;
+      opacity: 0.95;
+      margin-top: 3px;
+    }
+
+    .trust-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 16px;
+      font-size: 0.82rem;
+      color: #94a3b8;
+      font-weight: 600;
+    }
+
+    /* Hero Cover Showcase */
+    .cover-showcase {
+      background: linear-gradient(145deg, #161f33 0%, #0d1322 100%);
+      border: 2px solid rgba(255, 85, 0, 0.45);
+      border-radius: 22px;
+      padding: 24px;
+      text-align: center;
+      position: relative;
+      box-shadow: 0 28px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    .floating-badge {
+      position: absolute;
+      top: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: linear-gradient(90deg, #dc2626, #ea580c);
+      color: #fff;
+      font-weight: 900;
+      font-size: 0.78rem;
+      padding: 6px 18px;
+      border-radius: 999px;
+      white-space: nowrap;
+      box-shadow: 0 8px 20px rgba(220, 38, 38, 0.45);
+      letter-spacing: 0.5px;
+    }
+
+    .cover-img-wrap {
+      border-radius: 14px;
+      overflow: hidden;
+      margin-bottom: 18px;
+      background: linear-gradient(135deg, #ff5500 0%, #b91c1c 55%, #090d16 100%);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .cover-img-wrap img {
+      width: 100%;
+      height: auto;
+      display: block;
+      object-fit: cover;
+    }
+
+    /* Fallback visual if user hasn't uploaded capa.png yet */
+    .cover-fallback {
+      padding: 36px 20px;
+      color: #fff;
+      text-align: center;
+    }
+
+    .cover-fallback .tag-top {
+      display: inline-block;
+      background: #000;
+      color: #facc15;
+      font-weight: 900;
+      font-size: 0.75rem;
+      padding: 4px 12px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+      letter-spacing: 1px;
+    }
+
+    .cover-fallback h2 {
+      font-size: 2.1rem;
+      font-weight: 900;
+      line-height: 1.05;
+      text-transform: uppercase;
+      margin-bottom: 6px;
+      text-shadow: 0 4px 14px rgba(0, 0, 0, 0.4);
+    }
+
+    .cover-fallback .year-pill {
+      display: inline-block;
+      background: #facc15;
+      color: #090d16;
+      font-weight: 900;
+      font-size: 1.15rem;
+      padding: 4px 16px;
+      border-radius: 8px;
+      margin-bottom: 12px;
+    }
+
+    .cover-fallback p {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #fef3c7;
+    }
+
+    .price-strip {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 14px;
+      padding: 16px;
+    }
+
+    .price-strip .old {
+      font-size: 0.88rem;
+      color: #94a3b8;
+      text-decoration: line-through;
+    }
+
+    .price-strip .now {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.5rem;
+      font-weight: 900;
+      color: #4ade80;
+      line-height: 1.1;
+      margin: 4px 0;
+    }
+
+    .price-strip .desc {
+      font-size: 0.82rem;
+      color: #e2e8f0;
+      font-weight: 600;
+    }
+
+    /* Sections */
+    section {
+      padding: 76px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 50px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--accent-orange);
+      font-weight: 800;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      margin-bottom: 10px;
+    }
+
+    .section-head h2 {
+      font-size: 2.15rem;
+      font-weight: 900;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .section-head p {
+      font-size: 1.06rem;
+      color: var(--text-muted);
+    }
+
+    /* Pain / Identification Section */
+    .bg-soft {
+      background-color: #f8fafc;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .pain-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .pain-card {
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      padding: 28px 24px;
+      box-shadow: 0 6px 20px rgba(15, 23, 42, 0.04);
+    }
+
+    .pain-card .icon {
+      font-size: 1.9rem;
+      margin-bottom: 14px;
+      display: block;
+    }
+
+    .pain-card h3 {
+      font-size: 1.12rem;
+      font-weight: 800;
+      margin-bottom: 10px;
+      color: var(--text-dark);
+    }
+
+    .pain-card p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    /* Main Product Highlight */
+    .main-ebook-box {
+      background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+      color: var(--white);
+      border-radius: 24px;
+      padding: 44px;
+      display: grid;
+      grid-template-columns: 1.3fr 0.7fr;
+      gap: 36px;
+      align-items: center;
+      box-shadow: 0 20px 45px rgba(15, 23, 42, 0.18);
+    }
+
+    .main-ebook-box .tag-main {
+      display: inline-block;
+      background: var(--accent-orange);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 5px 14px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+
+    .main-ebook-box h3 {
+      font-size: 1.85rem;
+      font-weight: 900;
+      margin-bottom: 14px;
+      line-height: 1.2;
+    }
+
+    .main-ebook-box ul {
+      list-style: none;
+      display: grid;
+      gap: 11px;
+      margin-top: 20px;
+    }
+
+    .main-ebook-box ul li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.97rem;
+      color: #e2e8f0;
+    }
+
+    .main-ebook-box ul li span {
+      color: #4ade80;
+      font-weight: 900;
+    }
+
+    .main-price-tag {
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 18px;
+      padding: 28px 22px;
+      text-align: center;
+    }
+
+    /* 4 FREE BONUSES SECTION - STAR OF THE PAGE */
+    .bonuses-section {
+      background: radial-gradient(circle at top center, #182238 0%, #090d16 80%);
+      color: var(--white);
+    }
+
+    .bonuses-section .section-head h2 {
+      color: var(--white);
+    }
+
+    .bonuses-section .section-head p {
+      color: var(--text-light-muted);
+    }
+
+    .bonus-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 26px;
+    }
+
+    .bonus-card {
+      background: var(--bg-card-dark);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-radius: 20px;
+      padding: 30px 26px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+
+    .bonus-card:hover {
+      transform: translateY(-4px);
+      border-color: #22c55e;
+    }
+
+    .bonus-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      gap: 10px;
+    }
+
+    .bonus-number {
+      background: rgba(255, 85, 0, 0.2);
+      color: #fb923c;
+      border: 1px solid rgba(255, 85, 0, 0.45);
+      font-weight: 800;
+      font-size: 0.78rem;
+      padding: 5px 12px;
+      border-radius: 8px;
+      text-transform: uppercase;
+    }
+
+    .bonus-free-pill {
+      background: #16a34a;
+      color: #fff;
+      font-weight: 900;
+      font-size: 0.78rem;
+      padding: 5px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.5px;
+    }
+
+    .bonus-card h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--white);
+      margin-bottom: 10px;
+      line-height: 1.3;
+    }
+
+    .bonus-card p {
+      font-size: 0.95rem;
+      color: var(--text-light-muted);
+      margin-bottom: 20px;
+    }
+
+    .bonus-price-footer {
+      border-top: 1px dashed rgba(255, 255, 255, 0.15);
+      padding-top: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.92rem;
+    }
+
+    .bonus-price-footer .strike {
+      color: #f87171;
+      text-decoration: line-through;
+      font-weight: 700;
+    }
+
+    .bonus-price-footer .zero {
+      color: #4ade80;
+      font-weight: 900;
+      font-size: 1.05rem;
+    }
+
+    /* 7-Day Roadmap */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+
+    .step-box {
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      border-radius: 16px;
+      padding: 26px 20px;
+      position: relative;
+    }
+
+    .step-num {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background: #fff7ed;
+      color: var(--accent-orange);
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 900;
+      font-size: 1.15rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    .step-box h3 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .step-box p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    /* Value Stack & Final Offer Box */
+    .offer-wrap {
+      background: linear-gradient(160deg, #090d16 0%, #111827 100%);
+      color: var(--white);
+    }
+
+    .stack-card {
+      background: var(--white);
+      color: var(--text-dark);
+      max-width: 760px;
+      margin: 0 auto;
+      border-radius: 26px;
+      padding: 46px 40px;
+      box-shadow: 0 30px 70px rgba(0, 0, 0, 0.55);
+      border: 4px solid var(--accent-orange);
+    }
+
+    .stack-header {
+      text-align: center;
+      margin-bottom: 28px;
+    }
+
+    .stack-header h2 {
+      font-size: 2rem;
+      font-weight: 900;
+      margin-bottom: 8px;
+      color: #090d16;
+    }
+
+    .stack-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 28px;
+    }
+
+    .stack-table tr {
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .stack-table td {
+      padding: 13px 8px;
+      font-size: 0.97rem;
+      font-weight: 600;
+    }
+
+    .stack-table td.item-val {
+      text-align: right;
+      white-space: nowrap;
+      font-weight: 800;
+    }
+
+    .tag-gratis {
+      background: #dcfce7;
+      color: #15803d;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 0.82rem;
+      font-weight: 900;
+      margin-left: 6px;
+    }
+
+    .final-price-box {
+      background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+      border: 2px dashed #22c55e;
+      border-radius: 18px;
+      padding: 26px 20px;
+      text-align: center;
+      margin-bottom: 26px;
+    }
+
+    .final-price-box .total-old {
+      font-size: 1.05rem;
+      color: #475569;
+      font-weight: 700;
+    }
+
+    .final-price-box .total-old s {
+      color: #dc2626;
+    }
+
+    .final-price-box .big-price {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 3.5rem;
+      font-weight: 900;
+      color: #15803d;
+      line-height: 1.08;
+      margin: 6px 0;
+    }
+
+    .final-price-box .pay-info {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: #166534;
+    }
+
+    /* Guarantee */
+    .guarantee-card {
+      max-width: 880px;
+      margin: 0 auto;
+      background: #f8fafc;
+      border: 1px solid var(--border-light);
+      border-radius: 22px;
+      padding: 38px;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .seal-7 {
+      width: 118px;
+      height: 118px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff5500, #dc2626);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      text-align: center;
+      box-shadow: 0 12px 26px rgba(220, 38, 38, 0.3);
+    }
+
+    .seal-7 strong {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 2.5rem;
+      line-height: 1;
+    }
+
+    .seal-7 span {
+      font-size: 0.72rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-top: 2px;
+    }
+
+    /* FAQ */
+    .faq-wrap {
+      max-width: 800px;
+      margin: 0 auto;
+      display: grid;
+      gap: 14px;
+    }
+
+    details {
+      background: var(--white);
+      border: 1px solid var(--border-light);
+      border-radius: 14px;
+      padding: 18px 22px;
+    }
+
+    summary {
+      font-weight: 800;
+      font-size: 1.02rem;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    summary::-webkit-details-marker {
+      display: none;
+    }
+
+    summary::after {
+      content: "+";
+      font-size: 1.45rem;
+      color: var(--accent-orange);
+      font-weight: 900;
+    }
+
+    details[open] summary::after {
+      content: "−";
+    }
+
+    details p {
+      margin-top: 12px;
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Footer */
+    footer {
+      background: #070a11;
+      color: #94a3b8;
+      text-align: center;
+      padding: 44px 20px;
+      font-size: 0.86rem;
+    }
+
+    footer a {
+      color: #4ade80;
+      text-decoration: none;
+      font-weight: 700;
+    }
+
+    /* Floating WhatsApp */
+    .wa-float {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      background: #25d366;
+      color: #fff;
+      padding: 14px 22px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 0.93rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      box-shadow: 0 12px 28px rgba(37, 211, 102, 0.45);
+      z-index: 999;
+      transition: transform 0.2s ease;
+    }
+
+    .wa-float:hover {
+      transform: scale(1.05);
+    }
+
+    /* Responsive */
+    @media (max-width: 920px) {
+      .hero-grid, .main-ebook-box {
+        grid-template-columns: 1fr;
+      }
+      .pain-grid {
+        grid-template-columns: 1fr;
+      }
+      .bonus-grid {
+        grid-template-columns: 1fr;
+      }
+      .steps-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .hero h1 {
+        font-size: 2.15rem;
+      }
+    }
+
+    @media (max-width: 580px) {
+      .steps-grid {
+        grid-template-columns: 1fr;
+      }
+      .stack-card {
+        padding: 32px 20px;
+      }
+      .guarantee-card {
+        flex-direction: column;
+        text-align: center;
+      }
+      .final-price-box .big-price {
+        font-size: 2.8rem;
+      }
+      .stack-table td {
+        font-size: 0.88rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Barra de Urgência Fixa no Topo -->
+  <div class="urgency-bar">
+    🔥 OFERTA RELÂMPAGO VERÃO 2027: PAGUE 1 GUIA POR R$ 27,00 E LEVE 4 E-BOOKS DE BÔNUS GRÁTIS!
+  </div>
+
+  <!-- Dobra Principal (Hero) -->
+  <header class="hero">
+    <div class="container hero-grid">
+      <div>
+        <div class="pill-tag">🔥 PROTOCOLO SECA RÁPIDO • VERÃO 2027</div>
+        <h1>
+          Desinche, Queime Gordura e Chegue no <span class="highlight-orange">Verão 2027</span> com o Corpo que Você Deseja — <span class="highlight-green">Sem Passar Fome!</span>
+        </h1>
+        <p class="hero-sub">
+          Tenha acesso imediato ao guia prático com <strong>10 Receitas Estratégicas para Emagrecer</strong> e destrave seus resultados sem academias caras ou dietas restritivas impossíveis de seguir.
+        </p>
+
+        <div class="combo-alert">
+          🎁 <strong>CONDIÇÃO EXCLUSIVA HOJE:</strong> Ao garantir o guia principal por apenas <strong>R$ 27,00</strong>, você recebe <strong>4 E-BOOKS COMPLETOS DE GRAÇA</strong> (avaliados em R$ 24,90 cada — R$ 99,60 em bônus por R$ 0,00!).
+        </div>
+
+        <a href="https://pay.hotmart.com/E108892692F" target="_blank" rel="noopener noreferrer" class="btn-cta">
+          QUERO MEU ACESSO + 4 BÔNUS GRÁTIS →
+          <span class="btn-sub">Pagamento único de R$ 27,00 • Envio imediato no e-mail</span>
+        </a>
+
+        <div class="trust-row">
+          <span>🔒 Compra 100% Segura (Hotmart)</span>
+          <span>📩 Receba na hora no E-mail</span>
+          <span>🛡️ 7 Dias de Garantia</span>
+        </div>
+      </div>
+
+      <!-- Showcase Visual da Capa -->
+      <div class="cover-showcase">
+        <div class="floating-badge">LEVE 5 • PAGUE APENAS 1</div>
+
+        <div class="cover-img-wrap">
+          <!-- Se você subir sua imagem com o nome capa.png no GitHub, ela aparece aqui automaticamente -->
+          <img src="capa.png" alt="Capa Seca Rápido Verão 2027" onerror="this.style.display='none'; document.getElementById('fallback-cover').style.display='block';" />
+          <div id="fallback-cover" class="cover-fallback" style="display:none;">
+            <span class="tag-top">EDICÃO COMPLETA + 4 BÔNUS</span>
+            <h2>SECA RÁPIDO</h2>
+            <div class="year-pill">VERÃO 2027</div>
+            <p>10 Receitas Estratégicas + Protocolo Acelerador de Resultados</p>
+          </div>
+        </div>
+
+        <div class="price-strip">
+          <div class="old">Valor total dos 5 e-books: R$ 126,60</div>
+          <div class="now">R$ 27,00</div>
+          <div class="desc">Acesso imediato aos 5 PDFs completos • Sem mensalidades</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Bloco de Identificação / Dores -->
+  <section class="bg-soft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Você se identifica com isso?</span>
+        <h2>Por que a maioria desiste antes mesmo do verão chegar?</h2>
+        <p>O problema nunca foi falta de força de vontade — mas tentar seguir métodos complicados que não cabem na sua rotina real.</p>
+      </div>
+
+      <div class="pain-grid">
+        <div class="pain-card">
+          <span class="icon">😩</span>
+          <h3>Dietas caras e sem sabor</h3>
+          <p>Cardápios cheios de ingredientes difíceis de achar que pesam no bolso e fazem você abandonar tudo na primeira semana.</p>
+        </div>
+
+        <div class="pain-card">
+          <span class="icon">🍫</span>
+          <h3>Ansiedade e vontade de doce</h3>
+          <p>Você até tenta comer direito durante o dia, mas à noite bate aquela compulsão por açúcar e coloca o esforço a perder.</p>
+        </div>
+
+        <div class="pain-card">
+          <span class="icon">⏳</span>
+          <h3>Falta de tempo para treinar</h3>
+          <p>Rotina corrida, trabalho e cansaço impedem horas na academia — você precisa de estratégias rápidas que funcionem em casa.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Produto Principal -->
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">O Método Passo a Passo</span>
+        <h2>Conheça o Guia Principal que vai destravar sua queima de gordura</h2>
+      </div>
+
+      <div class="main-ebook-box">
+        <div>
+          <span class="tag-main">GUIA PRINCIPAL • PDF ILUSTRADO</span>
+          <h3>E-book: 10 Receitas para Emagrecer pro Verão 2027</h3>
+          <p style="color:#cbd5e1; font-size:0.98rem;">
+            Uma seleção direta ao ponto com receitas práticas, saborosas e termogênicas pensadas para desinchar rápido, acelerar o metabolismo e manter a saciedade ao longo do dia.
+          </p>
+          <ul>
+            <li><span>✓</span> Preparo rápido com ingredientes simples que você já tem na cozinha</li>
+            <li><span>✓</span> Opções estratégicas para café da manhã, almoço, lanches e jantar leve</li>
+            <li><span>✓</span> Combinações que reduzem a retenção de líquidos logo nos primeiros dias</li>
+            <li><span>✓</span> Arquivo em PDF nítido para ler no celular, tablet, computador ou imprimir</li>
+          </ul>
+        </div>
+
+        <div class="main-price-tag">
+          <p style="font-size:0.85rem; color:#94a3b8; text-transform:uppercase; font-weight:700; margin-bottom:6px;">Investimento Único</p>
+          <div style="font-family:'Montserrat',sans-serif; font-size:2.8rem; font-weight:900; color:#4ade80; line-height:1;">R$ 27,00</div>
+          <p style="font-size:0.85rem; color:#e2e8f0; margin:10px 0 18px;">+ 4 E-books de Bônus Liberados na Hora</p>
+          <a href="https://pay.hotmart.com/E108892692F" target="_blank" rel="noopener noreferrer" class="btn-cta" style="padding:14px 20px; font-size:1rem;">
+            GARANTIR AGORA →
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Os 4 Bônus Gratuitos -->
+  <section class="bonuses-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow" style="color:#4ade80;">PRESENTE EXCLUSIVO • COMPRE 1 E LEVE 5</span>
+        <h2>Você paga apenas R$ 27,00 e recebe estes 4 E-books de GRAÇA!</h2>
+        <p>Cada um desses materiais é vendido separadamente por <strong>R$ 24,90</strong>, mas hoje todos os 4 saem por <strong>R$ 0,00</strong> dentro do seu pacote.</p>
+      </div>
+
+      <div class="bonus-grid">
+        <!-- Bônus 1 -->
+        <div class="bonus-card">
+          <div>
+            <div class="bonus-header">
+              <span class="bonus-number">🎁 Bônus #01</span>
+              <span class="bonus-free-pill">SAI DE GRAÇA HOJE</span>
+            </div>
+            <h3>E-book: 10 Exercícios para Emagrecer em Casa – Verão 2027</h3>
+            <p>Treinos rápidos e eficientes que ativam a queima calórica usando apenas o peso do próprio corpo, sem precisar de aparelhos ou academia.</p>
+          </div>
+          <div class="bonus-price-footer">
+            <span>Vendido separadamente: <span class="strike">R$ 24,90</span></span>
+            <span class="zero">Por R$ 0,00 (GRÁTIS)</span>
+          </div>
+        </div>
+
+        <!-- Bônus 2 -->
+        <div class="bonus-card">
+          <div>
+            <div class="bonus-header">
+              <span class="bonus-number">🎁 Bônus #02</span>
+              <span class="bonus-free-pill">SAI DE GRAÇA HOJE</span>
+            </div>
+            <h3>E-book: 10 Hábitos Saudáveis para Perder Peso – Verão 2027</h3>
+            <p>Pequenos ajustes diários na rotina, hidratação e sono que multiplicam seus resultados na balança e impedem o temido efeito sanfona.</p>
+          </div>
+          <div class="bonus-price-footer">
+            <span>Vendido separadamente: <span class="strike">R$ 24,90</span></span>
+            <span class="zero">Por R$ 0,00 (GRÁTIS)</span>
+          </div>
+        </div>
+
+        <!-- Bônus 3 -->
+        <div class="bonus-card">
+          <div>
+            <div class="bonus-header">
+              <span class="bonus-number">🎁 Bônus #03</span>
+              <span class="bonus-free-pill">SAI DE GRAÇA HOJE</span>
+            </div>
+            <h3>E-book: 10 Maneiras de Controlar a Vontade de Comer</h3>
+            <p>Técnicas práticas e imediatas para vencer a ansiedade noturna, cortar a compulsão por doces e manter o foco sem sofrimento.</p>
+          </div>
+          <div class="bonus-price-footer">
+            <span>Vendido separadamente: <span class="strike">R$ 24,90</span></span>
+            <span class="zero">Por R$ 0,00 (GRÁTIS)</span>
+          </div>
+        </div>
+
+        <!-- Bônus 4 -->
+        <div class="bonus-card">
+          <div>
+            <div class="bonus-header">
+              <span class="bonus-number">🎁 Bônus #04</span>
+              <span class="bonus-free-pill">SAI DE GRAÇA HOJE</span>
+            </div>
+            <h3>E-book: 10 Maneiras de Fazer o Método Funcionar 100%</h3>
+            <p>O guia de blindagem e aceleração com os segredos de organização para você extrair o máximo de resultado desde o primeiro dia.</p>
+          </div>
+          <div class="bonus-price-footer">
+            <span>Vendido separadamente: <span class="strike">R$ 24,90</span></span>
+            <span class="zero">Por R$ 0,00 (GRÁTIS)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Como Funciona na Prática -->
+  <section class="bg-soft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Simples, Rápido e Automático</span>
+        <h2>Como você começa ainda hoje em 4 passos</h2>
+      </div>
+
+      <div class="steps-grid">
+        <div class="step-box">
+          <div class="step-num">1</div>
+          <h3>Garanta sua vaga</h3>
+          <p>Clique no botão verde desta página e finalize seu pedido seguro na Hotmart por R$ 27,00.</p>
+        </div>
+
+        <div class="step-box">
+          <div class="step-num">2</div>
+          <h3>Receba no E-mail</h3>
+          <p>No PIX ou Cartão, os 5 PDFs completos chegam automaticamente no seu e-mail em segundos.</p>
+        </div>
+
+        <div class="step-box">
+          <div class="step-num">3</div>
+          <h3>Aplique de Casa</h3>
+          <p>Escolha suas receitas favoritas, siga os hábitos e faça os treinos rápidos no seu horário.</p>
+        </div>
+
+        <div class="step-box">
+          <div class="step-num">4</div>
+          <h3>Veja a Diferença</h3>
+          <p>Sinta seu corpo desinchar, suas roupas folgarem e sua autoestima subir rumo ao Verão 2027.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Oferta Final / Value Stack -->
+  <section class="offer-wrap" id="oferta">
+    <div class="container">
+      <div class="stack-card">
+        <div class="stack-header">
+          <span class="pill-tag" style="background:#fff7ed; color:#ea580c; border-color:#fdba74; margin-bottom:12px;">
+            COMBO COMPLETO 5 EM 1 • ACESSO IMEDIATO
+          </span>
+          <h2>Resumo de Tudo o Que Você Vai Levar Hoje:</h2>
+          <p style="color:#475569;">Você paga apenas pelo guia principal e leva os 4 bônus de presente.</p>
+        </div>
+
+        <table class="stack-table">
+          <tr>
+            <td>📘 <strong>Guia Principal:</strong> 10 Receitas para Emagrecer pro Verão 2027</td>
+            <td class="item-val">R$ 27,00</td>
+          </tr>
+          <tr>
+            <td>🎁 <strong>Bônus 1:</strong> 10 Exercícios para Emagrecer em Casa</td>
+            <td class="item-val"><s>R$ 24,90</s> <span class="tag-gratis">R$ 0,00</span></td>
+          </tr>
+          <tr>
+            <td>🎁 <strong>Bônus 2:</strong> 10 Hábitos Saudáveis para Perder Peso</td>
+            <td class="item-val"><s>R$ 24,90</s> <span class="tag-gratis">R$ 0,00</span></td>
+          </tr>
+          <tr>
+            <td>🎁 <strong>Bônus 3:</strong> 10 Maneiras de Controlar a Vontade de Comer</td>
+            <td class="item-val"><s>R$ 24,90</s> <span class="tag-gratis">R$ 0,00</span></td>
+          </tr>
+          <tr>
+            <td>🎁 <strong>Bônus 4:</strong> 10 Maneiras de Fazer o Método Funcionar 100%</td>
+            <td class="item-val"><s>R$ 24,90</s> <span class="tag-gratis">R$ 0,00</span></td>
+          </tr>
+        </table>
+
+        <div class="final-price-box">
+          <div class="total-old">De <s>R$ 126,60</s> (você economiza R$ 99,60 em bônus!) por apenas:</div>
+          <div class="big-price">R$ 27,00</div>
+          <div class="pay-info">Pagamento Único • PIX, Cartão de Crédito ou Boleto • Sem Mensalidades</div>
+        </div>
+
+        <div style="text-align:center;">
+          <a href="https://pay.hotmart.com/E108892692F" target="_blank" rel="noopener noreferrer" class="btn-cta" style="max-width:520px;">
+            SIM! QUERO OS 5 E-BOOKS POR R$ 27,00 →
+            <span class="btn-sub">Clique aqui para liberar seu acesso imediato no e-mail</span>
+          </a>
+        </div>
+
+        <p style="text-align:center; margin-top:18px; font-size:0.86rem; color:#64748b;">
+          Precisa de ajuda? Fale direto no WhatsApp: <strong>(22) 98805-4360</strong>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Garantia Incondicional de 7 Dias -->
+  <section>
+    <div class="container">
+      <div class="guarantee-card">
+        <div class="seal-7">
+          <strong>7</strong>
+          <span>Dias de Garantia</span>
+        </div>
+        <div>
+          <h3 style="font-size:1.5rem; font-weight:900; margin-bottom:8px; color:#090d16;">
+            Desafio Risco Zero: Garantia Blindada de 7 Dias
+          </h3>
+          <p style="color:#475569; font-size:0.98rem;">
+            Sua compra é 100% garantida pela <strong>Hotmart</strong>. Adquira o combo agora, baixe os 5 e-books no seu e-mail e teste as receitas e estratégias por 7 dias completos. Se por qualquer motivo você achar que o conteúdo não é para você, basta pedir o reembolso dentro do prazo e devolvemos cada centavo dos seus <strong>R$ 27,00</strong> sem perguntas ou burocracia.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Perguntas Frequentes (FAQ) -->
+  <section class="bg-soft">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Dúvidas Frequentes</span>
+        <h2>Tudo o que você precisa saber antes de começar</h2>
+      </div>
+
+      <div class="faq-wrap">
+        <details>
+          <summary>Os 4 e-books de bônus vêm mesmo de graça junto com o principal?</summary>
+          <p>Sim! Pagando apenas R$ 27,00 pelo guia principal (10 Receitas para Emagrecer pro Verão 2027), você recebe automaticamente os outros 4 e-books completos na mesma área de acesso sem pagar nenhum centavo a mais.</p>
+        </details>
+
+        <details>
+          <summary>Como e onde eu recebo os arquivos após o pagamento?</summary>
+          <p>Assim que o pagamento for confirmado, você recebe automaticamente um e-mail da Hotmart com o seu link exclusivo para acessar e baixar todos os 5 e-books em PDF no celular, tablet, computador ou imprimir.</p>
+        </details>
+
+        <details>
+          <summary>Em quanto tempo o acesso chega no meu e-mail?</summary>
+          <p>Pagamentos via PIX ou Cartão de Crédito liberam o acesso em poucos segundos. Pagamentos via boleto bancário levam de 1 a 2 dias úteis para compensar.</p>
+        </details>
+
+        <details>
+          <summary>Preciso comprar ingredientes caros ou fazer academia?</summary>
+          <p>Não! Todas as receitas foram pensadas com alimentos acessíveis do dia a dia, e o bônus de exercícios foi criado para ser feito em casa, sem equipamentos.</p>
+        </details>
+
+        <details>
+          <summary>O pagamento é único ou tem mensalidade?</summary>
+          <p>Pagamento único de R$ 27,00. Você paga uma única vez e o material é seu para sempre.</p>
+        </details>
+
+        <details>
+          <summary>Como falo com o suporte se tiver alguma dúvida?</summary>
+          <p>É só clicar no botão verde do WhatsApp no canto desta tela ou mandar mensagem diretamente para o número (22) 98805-4360.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="container">
+      <p style="color:#f8fafc; font-weight:800; font-size:0.95rem; margin-bottom:8px;">
+        Protocolo Seca Rápido – Verão 2027 • Combo Completo 5 em 1
+      </p>
+      <p style="margin-bottom:14px;">
+        Suporte Oficial via WhatsApp: <a href="https://wa.me/5522988054360" target="_blank" rel="noopener noreferrer">(22) 98805-4360</a> • Entrega Automática via Hotmart
+      </p>
+      <p style="font-size:0.78rem; color:#64748b; max-width:760px; margin:0 auto;">
+        Aviso Legal: Os resultados podem variar de pessoa para pessoa de acordo com a dedicação, rotina e metabolismo individual. Este material tem caráter informativo e educacional e não substitui acompanhamento médico ou nutricional profissional.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante WhatsApp Completo -->
+  <a href="https://wa.me/5522988054360?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20o%20Combo%20Seca%20R%C3%A1pido%20Ver%C3%A3o%202027%20(5%20e-books%20por%20R%24%2027)." class="wa-float" target="_blank" rel="noopener noreferrer">
+    💬 Dúvidas? WhatsApp
+  </a>
+
+</body>
+</html>
